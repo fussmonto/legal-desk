@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-16T02:31:24.054021+00:00",
- "count": 14,
+ "updated": "2026-12-16T17:27:56.039562+00:00",
+ "count": 15,
  "jobs": [
+  {
+   "id": "f055a194754f",
+   "title": "Assistant Manager – Legal",
+   "company": "RECEX",
+   "location": "Kolkata, West Bengal",
+   "url": "https://www.adzuna.in/details/6006928870?utm_medium=api&utm_source=a363223c",
+   "source": "Adzuna",
+   "salary": "₹700,000 – ₹700,000 / yr",
+   "posted": "2026-12-16T22:19:09+00:00",
+   "category": "Real estate / developer",
+   "match": 100,
+   "matched_skills": [
+    "title search",
+    "due diligence",
+    "drafting",
+    "real estate",
+    "property",
+    "rera",
+    "land",
+    "litigation"
+   ],
+   "desc": "Job Description: Job Summary The Assistant Manager – Legal will support the Legal Department in the day-to-day handling of property documentation, title due diligence, contracts, RERA and statutory compliance, and litigation for SIBPL’s real estate and construction projects. The role is hands-on and focuses on accurate drafting, thorough verification and timely follow-up. Key Responsibilities Title Due Diligence and Property Documentation • Conduct title searches and verify land records, chain …",
+   "also_on": [],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16"
+  },
   {
    "id": "57a946b317c1",
    "title": "Real estate advocate ( Kolkata)",
